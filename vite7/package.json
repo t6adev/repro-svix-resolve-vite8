@@ -1,0 +1,21 @@
+{
+  "name": "repro-vite7",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "resend": "^6.10.0"
+  },
+  "devDependencies": {
+    "@cloudflare/vitest-pool-workers": "^0.14.0",
+    "vitest": "^4.1.2",
+    "wrangler": "^4.79.0"
+  },
+  "pnpm": {
+    "overrides": {
+      "vite": "~7.3.1"
+    }
+  }
+}
